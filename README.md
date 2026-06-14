@@ -1,36 +1,29 @@
-# Task Manager Frontend - ESE Assignment Submission
 
-## Assignment Information
+# Task Manager Frontend
 
-- **Module:** ESE1 - Enterprise Software Engineering
-- **Student:** Brittney Lightfoot
-- **Submission Date:** May 2026
+## Live Deployment
 
----
+| Component | URL |
+|-----------|-----|
+| **Live Frontend** | https://taskmanager-frontend.onrender.com |
+| **Backend API** | https://tackmaster-api.onrender.com/api |
 
 ## Project Overview
 
-A React-based frontend for the Task Manager API. Provides user authentication (register/login) and task management interface.
-
-### Live Application
-
-**Frontend URL:** (https://fuzzy-giggle-6jg7xpr4w99frgv5-5174.app.github.dev/)
-
-**Backend API:** (https://humble-broccoli-7g94jxrpxvv2x7pv-8000.app.github.dev/)
+React-based frontend for the Task Manager API. Provides user authentication and full CRUD operations for task management.
 
 ### Technology Stack
 
-| Component | Technology |
-|-----------|------------|
-| Framework | React 18 + Vite |
-| Routing | React Router DOM v6 |
-| HTTP Client | Axios |
-| Styling | CSS Modules |
-| Authentication | JWT (stored in localStorage) |
+| Technology | Version |
+|------------|---------|
+| React | 18.2.0 |
+| Vite | 5.0.0 |
+| React Router DOM | 6.22.0 |
+| Axios | 1.6.0 |
 
 ---
 
-## Features Implemented
+## Features
 
 | Feature | Status |
 |---------|--------|
@@ -38,18 +31,21 @@ A React-based frontend for the Task Manager API. Provides user authentication (r
 | User Login | ✅ |
 | JWT Token Storage | ✅ |
 | Protected Routes | ✅ |
-| Task List View | ✅ |
 | Create Task | ✅ |
-| Edit Task | ✅ |
+| Read Tasks | ✅ |
+| Update Task | ✅ |
 | Delete Task | ✅ |
 | User Profile | ✅ |
 | Logout | ✅ |
 
+**Full CRUD operations demonstrated.**
+
 ---
 
-## Setup Instructions
+## Local Development Setup
 
 ### Prerequisites
+
 - Node.js 18+
 - npm or yarn
 
@@ -57,8 +53,8 @@ A React-based frontend for the Task Manager API. Provides user authentication (r
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/bluTru3/task_manager_client
-cd taskmanager-frontend
+git clone https://github.com/bluTru3/task_manager_client.git
+cd task_manager_client
 
 # 2. Install dependencies
 npm install
@@ -66,8 +62,10 @@ npm install
 # 3. Create environment file
 cp .env.example .env.local
 
-# 4. Update the API URL in .env.local
+# 4. Update API URL in .env.local
 # VITE_API_URL=http://localhost:8000/api
 
 # 5. Start development server
 npm run dev
+
+#AI tools were used for debugging assistance, CLI support, and documentation formatting. I reviewed, tested, and understood the code.
